@@ -1,6 +1,6 @@
 #  Emoji Encoder
 
-A modern, elegant **React web application** that transforms text into compact **binary-encoded emoji sequences**, offering various levels of compression and accurate statistics.
+A **React web application** that transforms text into compact **binary-encoded emoji sequences**, offering various levels of compression and accurate statistics. USE FULL FOR IDK.
 
 ---
 
